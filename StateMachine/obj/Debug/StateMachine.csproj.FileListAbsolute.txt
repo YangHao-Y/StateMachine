@@ -1,0 +1,9 @@
+D:\学习\StateMachine\StateMachine\bin\Debug\StateMachine.exe
+D:\学习\StateMachine\StateMachine\bin\Debug\StateMachine.pdb
+D:\学习\StateMachine\StateMachine\obj\Debug\StateMachine.TEST.resources
+D:\学习\StateMachine\StateMachine\obj\Debug\StateMachine.Properties.Resources.resources
+D:\学习\StateMachine\StateMachine\obj\Debug\StateMachine.csproj.GenerateResource.cache
+D:\学习\StateMachine\StateMachine\obj\Debug\StateMachine.csproj.CoreCompileInputs.cache
+D:\学习\StateMachine\StateMachine\obj\Debug\StateMachine.exe
+D:\学习\StateMachine\StateMachine\obj\Debug\StateMachine.pdb
+D:\学习\StateMachine\StateMachine\bin\Debug\StateMachine.exe.config
